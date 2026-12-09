@@ -5,7 +5,7 @@ Working notes for this repo. Source of truth for the rules is [BRIEF.md](BRIEF.m
 ## Working agreements
 
 - Work in **English** in this project (chat, code, docs, commits).
-- **No code until the plan below is agreed.** Status on 2026-12-09: plan agreed and revised after an independent review; the first-hour SuperDoc test is done and passed; the engine (comparison, written forms, fill plan) passes its tests on the three real contracts; all four screens work end to end: Bayside filled through the form, checked, sent (faked) and saved in `output/`, and that file opens in Word; `README.md` and `PRODUCT.md` are written and the one command (`npm start`) was run on a clean copy; after Thales's review the same afternoon the finder was rebuilt to work from one contract and all four screens were reworked (see "Rework after Thales's review"); the optional LLM helper (`/api/suggest`) and `ai-history/` are not done.
+- **No code until the plan below is agreed.** Status on 2026-12-09: plan agreed and revised after an independent review; the first-hour SuperDoc test is done and passed; the engine (comparison, written forms, fill plan) passes its tests on the three real contracts; all four screens work end to end: Bayside filled through the form, checked, sent (faked) and saved in `output/`, and that file opens in Word; `README.md` and `PRODUCT.md` are written and the one command (`npm start`) was run on a clean copy; after Thales's review the same afternoon the finder was rebuilt to work from one contract and all four screens were reworked (see "Rework after Thales's review"); later the same afternoon one optional LLM helper was built and tested with a real call, the project was committed, and `ai-history/` was exported (see "Second round of changes from Thales" and the submission checklist).
 - Every AI session for this challenge is a deliverable (`ai-history/`, complete and unedited). The reviewers will read these chats, so reasoning and decisions should be visible in them.
 - **The main session plans, decides with Thales and checks everything.** When a choice is open: two or three options, a recommendation, and a question. No silent choices.
 - **Subagents** are used when they save context or can run independent work in parallel (research, testing, review). Each brief states: goal, files allowed, done when, what to report. The main session picks model and effort for each and tells Thales which were used.
@@ -660,7 +660,7 @@ Submission checklist:
 - [x] Clean copy runs with the one documented command (`npm start`), with no API key. Checked 2026-12-09 on a copy of the files a clone would hold, and again at 15:52 on a real clone of the first commit (`5410143`, 68 files): page up on a spare port, 82 tests pass, type check clean, history seeded, 23 things in 39 places marked, the paste box says it needs a key, no request outside localhost
 - [x] `README.md`
 - [x] `PRODUCT.md` (draft for Thales to read). 1,015 words after the cut of 15:30: 2 pages in Word at 10 pt, 3 at 11 pt
-- [ ] `ai-history/` complete
+- [ ] `ai-history/` complete: exported at about 16:05 as the raw session files (this session and nine subagent sessions, 28 files, copied unchanged; hashes of the subagent files compared). Counted, not read: no API key; it does contain Thales's private global instructions, his email, local paths and the workspace id. **Thales decided to send it as it is.** It is a snapshot: copy it again after the last message of the last session, then commit
 - [ ] `output/subcontract-bayside-concrete-co.docx`: produced again at 15:46 through the real form (and at 15:39 through the paste box with the real call), and before that at 14:56 after the rework, from the three contracts through the real form, read from its XML and opened in Word. Effective date and number are the assumptions Thales confirmed. Its summary names the example address used for the faked request to legal
 - [ ] Sent as a reply to the original message, at least 24 hours before the call
 
@@ -710,6 +710,7 @@ Made by Thales on 2026-12-09.
 | Effective date | New catalog field, typed by Renee, no default | Defaulting to today gives a date after Bayside's completion date in the demo |
 | Subcontract number | Typed, with the project prefix offered | Only one number of that project is known, so guessing the next is unreliable |
 | Bayside's effective date and number | **June 22, 2026 and NB-2026-047-SC-006, kept** (Thales, 2026-12-09, about 15:45) | The brief gives neither. The date is before the July 13 start; the number is the one after Palmetto's. Both are stated in `PRODUCT.md` as our assumptions |
+| Private content in `ai-history/` | **Sent as it is, unedited** (Thales, 2026-12-09, about 16:05) | The brief says an edited history makes the submission incomplete. What is in it is how he works, his email and local paths; no credential |
 | Time box | Planning and build reported separately and openly | The exported history shows it anyway |
 
 The three-kinds idea (blank, term, legal text) and the four-screen flow in Step 1 are accepted as the working design.

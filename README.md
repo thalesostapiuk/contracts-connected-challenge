@@ -105,7 +105,8 @@ catalog.json     the given catalog plus two entries, each with its reason
 docs/            the three given contracts, untouched
 output/          the Bayside contract the prototype produced, and its summary
 spike/           the throwaway SuperDoc test from the first hour, kept as evidence
-ai-history/      every AI session for this challenge, unedited
+ai-history/      every AI session for this challenge, unedited: one Claude Code session file (JSON Lines,
+                 one message per line) and, in subagents/, the nine agent sessions it started
 CLAUDE.md        the working notes: plan, decisions, test results, time log
 ```
 
