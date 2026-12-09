@@ -657,7 +657,7 @@ Before the call:
 - The optional recording, only if everything else is finished.
 
 Submission checklist:
-- [x] Clean copy runs with the one documented command (`npm start`), with no API key. Checked 2026-12-09 on a copy of the files a clone would hold; to repeat on a real clone once committed
+- [x] Clean copy runs with the one documented command (`npm start`), with no API key. Checked 2026-12-09 on a copy of the files a clone would hold, and again at 15:52 on a real clone of the first commit (`5410143`, 68 files): page up on a spare port, 82 tests pass, type check clean, history seeded, 23 things in 39 places marked, the paste box says it needs a key, no request outside localhost
 - [x] `README.md`
 - [x] `PRODUCT.md` (draft for Thales to read). 1,015 words after the cut of 15:30: 2 pages in Word at 10 pt, 3 at 11 pt
 - [ ] `ai-history/` complete
@@ -722,6 +722,7 @@ The three-kinds idea (blank, term, legal text) and the four-screen flow in Step 
 | 2026-12-09 11:52 | **Build clock starts.** First-hour SuperDoc test, in `spike/` (throwaway) |
 | 2026-12-09 11:58 | Test finished by the machine's clock: all six questions answered yes, in the browser and headless. Well inside the 45 minutes |
 | 2026-12-09 12:17 to 12:35 | Skeleton, engine contract and tests, engine, Tailwind tokens, upload screen. Checked in the browser in light, dark and at phone width |
+| 2026-12-09 15:38 to 15:53 | Real call to Claude tested with Thales's key; two gaps closed (short project name, next number after a send; 9 new tests); test files cleared from `output/`; first commit; `npm start` run on a real clone |
 | 2026-12-09 about 15:05 to 15:40 | Second round from Thales: seeded history, "Start a new contract", back one step, earlier subcontractors, zoom, the paste box and its route (6 new tests), `PRODUCT.md` cut to two pages, README. Each change run in the page; Bayside sent and saved twice more |
 | 2026-12-09 14:29 to 15:02 | Rework after the review: tests for the one-contract finder, the finder (subagent), new checks, memory, all four screens, documents. Run in the page with one, two and three contracts; Bayside sent and saved again |
 | 2026-12-09 14:10 to 14:21 | Review of Thales's list of UX changes, before building: security review (two fixes applied and tested: the send route, SuperDoc's usage report), a fresh tester playing Renee, the cause of the term-card screenshot |
