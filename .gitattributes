@@ -1,0 +1,2 @@
+# The AI history is kept byte for byte: git must not change its line endings.
+ai-history/** -text
