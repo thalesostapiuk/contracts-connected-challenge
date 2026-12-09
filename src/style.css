@@ -1,0 +1,264 @@
+/*
+  Look and feel, in one file.
+  Colours, type and motion were measured on contractsconnected.com (2026-12-09):
+  ink #0f1f2e, brand blue #0996d3, green #249e6b, Montserrat for headings, Geist for the interface,
+  IBM Plex Mono for small uppercase labels, 6px buttons, 10px cards, soft navy shadows.
+  The dark colours, the amber for "a person must decide" and the violet for "always the same" are ours:
+  the site has none of them.
+*/
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --page: #ffffff;
+  --surface: #ffffff;
+  --sunken: #f4f6f8;
+  --ink: #0f1f2e;
+  --muted: rgb(15 31 46 / 0.62);
+  --line: rgb(15 31 46 / 0.1);
+  --line-strong: rgb(15 31 46 / 0.18);
+  --brand: #0996d3;
+  --brand-ink: #0773a2;
+  --brand-soft: #e6f4fa;
+  --ok: #249e6b;
+  --ok-ink: #17734c;
+  --ok-soft: #eaf7f1;
+  --warn: #c77a0a;
+  --warn-ink: #8a5300;
+  --warn-soft: #fdf4e3;
+  --bad-ink: #b3261e;
+  --bad-soft: #fdecea;
+  --fixed: #6d5bd0;
+  --fixed-ink: #4c3db0;
+  --fixed-soft: #efecfb;
+  --signing: #5b6875;
+  --dot: rgb(15 31 46 / 0.13);
+  --shadow: rgb(15 31 46 / 0.08);
+  --wash: linear-gradient(100deg, #f4f6f8 0%, #e6f4fa 55%, #9ed5ee 100%);
+}
+
+.dark {
+  --page: #08131d;
+  --surface: #0f1f2e;
+  --sunken: #0c1926;
+  --ink: #f1f5f8;
+  --muted: rgb(255 255 255 / 0.62);
+  --line: rgb(255 255 255 / 0.1);
+  --line-strong: rgb(255 255 255 / 0.22);
+  --brand: #0996d3;
+  --brand-ink: #6cc9f0;
+  --brand-soft: rgb(9 150 211 / 0.16);
+  --ok: #2fb47c;
+  --ok-ink: #6ddcab;
+  --ok-soft: rgb(36 158 107 / 0.16);
+  --warn: #e0a13a;
+  --warn-ink: #f3c677;
+  --warn-soft: rgb(224 161 58 / 0.14);
+  --bad-ink: #ff9d94;
+  --bad-soft: rgb(220 70 60 / 0.16);
+  --fixed: #9d8df1;
+  --fixed-ink: #c4b9ff;
+  --fixed-soft: rgb(125 105 225 / 0.18);
+  --signing: #9aa7b3;
+  --dot: rgb(255 255 255 / 0.1);
+  --shadow: rgb(0 0 0 / 0.4);
+  --wash: linear-gradient(100deg, #0f1f2e 0%, #0e3048 55%, #0a5c86 100%);
+}
+
+@theme inline {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Montserrat Variable', 'Geist Variable', ui-sans-serif, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-ok: var(--ok);
+  --color-ok-ink: var(--ok-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-ink: var(--warn-ink);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-ink: var(--bad-ink);
+  --color-bad-soft: var(--bad-soft);
+  --color-fixed: var(--fixed);
+  --color-fixed-ink: var(--fixed-ink);
+  --color-fixed-soft: var(--fixed-soft);
+  --color-signing: var(--signing);
+
+  --shadow-lift: 0 14px 44px 0 var(--shadow);
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-rise: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-page font-sans text-[15px] leading-relaxed text-ink antialiased;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Small uppercase label, as on the site. */
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium tracking-[0.12em] text-muted uppercase;
+  }
+  .tag {
+    @apply inline-flex items-center gap-1.5 rounded-[3px] border border-line-strong px-2 py-1 font-mono text-[11px] tracking-[0.08em] whitespace-nowrap text-muted uppercase;
+  }
+  .card {
+    @apply rounded-[10px] border border-line bg-surface;
+  }
+  /* A text box, a date box, a list. */
+  .field {
+    @apply min-h-10 w-full rounded-md border border-line-strong bg-surface px-3 py-2 transition duration-200;
+  }
+  .field:focus {
+    @apply border-brand outline-none;
+    box-shadow: 0 0 0 3px var(--brand-soft);
+  }
+  .btn {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-md px-5 font-display text-[15px] font-semibold whitespace-nowrap transition duration-200 ease-out;
+  }
+  .btn:disabled {
+    @apply cursor-not-allowed opacity-40;
+  }
+  .btn-primary {
+    @apply bg-brand text-white;
+  }
+  .btn-primary:not(:disabled):hover {
+    @apply -translate-y-px brightness-110;
+  }
+  .btn-quiet {
+    @apply border border-line-strong text-ink;
+  }
+  .btn-quiet:hover {
+    @apply bg-sunken;
+  }
+  /* Dotted paper and the blue wash, both from the site's hero. */
+  .dots {
+    background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  .wash {
+    background-image: var(--wash);
+  }
+
+  /* The one thing to press next on a screen: a thin gradient line that travels around it. */
+  .next {
+    position: relative;
+    isolation: isolate;
+  }
+  .next:not(:disabled)::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    z-index: -1;
+    border-radius: 10px;
+    padding: 2px;
+    background: conic-gradient(from var(--turn), #0996d3, #9ed5ee, #249e6b, #9ed5ee, #0996d3);
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+    animation: turn 2.6s linear infinite;
+  }
+
+  /* The step you are on. */
+  .beacon {
+    animation: beacon 1.8s ease-out infinite;
+  }
+
+  /* The side panel scrolls on its own, with a thin blue bar that keeps its distance from the content. */
+  .panel {
+    scrollbar-gutter: stable;
+  }
+  .panel::-webkit-scrollbar {
+    width: 5px;
+  }
+  .panel::-webkit-scrollbar-thumb {
+    border-radius: 3px;
+    background: var(--brand);
+  }
+  /* Browsers without the rule above (Firefox) get the standard one; setting both would switch the first off. */
+  @supports not selector(::-webkit-scrollbar) {
+    .panel {
+      scrollbar-width: thin;
+      scrollbar-color: var(--brand) transparent;
+    }
+  }
+
+  /* The contract is opened as soon as it is uploaded, out of sight, so it is ready when the next step shows it. */
+  .offstage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 900px;
+    height: 100vh;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+@property --turn {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes turn {
+  to {
+    --turn: 360deg;
+  }
+}
+@keyframes beacon {
+  0% {
+    box-shadow: 0 0 0 0 rgb(9 150 211 / 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgb(9 150 211 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

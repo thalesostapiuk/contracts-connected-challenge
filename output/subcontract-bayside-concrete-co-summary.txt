@@ -1,0 +1,19 @@
+FAKED SEND: no email was sent. Recorded 2026-12-09T18:46:26.849Z
+To: Luis Ferreira, Owner, Bayside Concrete Co. <luis.ferreira@example.com>
+Copy: Marcus Hale, Project Manager
+
+Subcontract NB-2026-047-SC-006 for Bayside Concrete Co.
+Project: Lakewood Elementary School Addition (NB-2026-047)
+Amount: $638,000.00. Start July 13, 2026, completion November 20, 2026.
+
+OK    Nothing is empty. Everything you fill in has a value. The signing dates are left as a line on purpose.
+OK    Retainage 5%: same as this project. Earlier on this project: 5% (Palmetto Drywall & Framing Co.). Other projects: 10% (Gulfstream Mechanical Services, Inc.), 10% (Summit Ridge Electric, LLC).
+OK    Everything you entered is in the Word file. All 30 places were read back from the file. Each holds what you entered, in the look of the text it replaced. The other 9 are kept as they were (below).
+OK    Kept as always the same. These stay as they read in the contract you uploaded:
+        - General Contractor Name: Northgate Builders, Inc.
+        - General Contractor Office Address: 1450 Harbor Point Drive, Suite 300, Tampa, FL 33602
+        - General Contractor Signer Name: Daniel R. Whitaker
+        - General Contractor Signer Title: Vice President of Operations
+OK    Nothing left over from the old contract. Also where nobody looks: the name stored inside the file reads “Subcontract NB-2026-047-SC-006”.
+OK    The wording is unchanged. 3,593 characters outside what you filled in were compared with subcontract-palmetto-drywall.docx, formatting included. Identical.
+LOOK  Wording not yet approved by legal. It is exactly what you uploaded, but nobody from legal has confirmed it here. You can still send.
