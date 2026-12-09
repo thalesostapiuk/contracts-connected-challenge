@@ -662,6 +662,8 @@ Submission checklist:
 - [x] `PRODUCT.md` (draft for Thales to read). 1,015 words after the cut of 15:30: 2 pages in Word at 10 pt, 3 at 11 pt
 - [ ] `ai-history/` complete: exported at about 16:05 as the raw session files (this session and nine subagent sessions, 28 files, copied unchanged; hashes of the subagent files compared). Counted, not read: no API key; it does contain Thales's private global instructions, his email, local paths and the workspace id. **Thales decided to send it as it is.** It is a snapshot: copy it again after the last message of the last session, then commit
 - [ ] `output/subcontract-bayside-concrete-co.docx`: produced again at 15:46 through the real form (and at 15:39 through the paste box with the real call), and before that at 14:56 after the rework, from the three contracts through the real form, read from its XML and opened in Word. Effective date and number are the assumptions Thales confirmed. Its summary names the example address used for the faked request to legal
+- [x] Pushed to the private repository at about 16:15: remote and local at the same commit, 97 files, no `.env`, the link answers 404 without sign-in. A `.gitattributes` rule keeps `ai-history/` byte for byte; the 27 subagent files in git were compared with the originals by hash
+- [ ] Reviewers invited (their GitHub user names are needed), or the repository made public
 - [ ] Sent as a reply to the original message, at least 24 hours before the call
 
 ### Candidates for "not built"
@@ -711,6 +713,7 @@ Made by Thales on 2026-12-09.
 | Subcontract number | Typed, with the project prefix offered | Only one number of that project is known, so guessing the next is unreliable |
 | Bayside's effective date and number | **June 22, 2026 and NB-2026-047-SC-006, kept** (Thales, 2026-12-09, about 15:45) | The brief gives neither. The date is before the July 13 start; the number is the one after Palmetto's. Both are stated in `PRODUCT.md` as our assumptions |
 | Private content in `ai-history/` | **Sent as it is, unedited** (Thales, 2026-12-09, about 16:05) | The brief says an edited history makes the submission incomplete. What is in it is how he works, his email and local paths; no credential |
+| How it is submitted | **A private GitHub repository**, `github.com/thalesostapiuk/contracts-connected-challenge` (Thales, 2026-12-09, about 16:15). The reviewers are invited by their GitHub user names, or it is made public later | The history holds private items, so nothing is exposed until he chooses who sees it |
 | Time box | Planning and build reported separately and openly | The exported history shows it anyway |
 
 The three-kinds idea (blank, term, legal text) and the four-screen flow in Step 1 are accepted as the working design.
