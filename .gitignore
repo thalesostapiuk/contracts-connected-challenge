@@ -5,3 +5,4 @@ dist/
 !.env.example
 spike/**/out/
 *.log
+*.zip
